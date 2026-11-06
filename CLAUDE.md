@@ -26,6 +26,7 @@ Dono: Ygor Betine (GitHub `ygorbetine`), diretor da Becine Studio. Repositório 
 ## Notas para a próxima versão
 - Thumbnail não aparece na fila: nunca foi implementada (`js/ui.js` desenha `<div class="mini"></div>` vazio). Pedir a URL da thumbnail ao yt-dlp, guardar no item/histórico e mostrar na caixa.
 - O título na fila mostra o ID do vídeo (ex.: `[0jmo…`), aparentemente vindo do nome do arquivo e não do título original.
+- Barra de progresso não anda (fica em "Iniciando…" até o fim): `--print after_move:filepath` deixa o yt-dlp em modo silencioso e as linhas de progresso não saem. Adicionar `--progress` aos args em `js/core/downloader.js`. Visto num vídeo do X de 4,6 GB que levou ~5 min.
 
 ## Próximos passos (nesta ordem)
 1. Clonar o repositório, aplicar os arquivos deste pacote (`.github/workflows/release.yml`, `CLAUDE.md`), conferir `.gitignore`, commit e push.
